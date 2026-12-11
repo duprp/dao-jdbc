@@ -12,7 +12,7 @@ public class Seller implements Serializable {
     private Date birthDate;
     private Double salary;
 
-    private Seller Seller;
+    private Department department;
 
 
     public Seller(){}
